@@ -1,0 +1,13 @@
+I'd like to make a few changes to the interface/API of easygui.  Before that we should make sure that someone isn't using or depending on a particular interface.
+
+Questions
+=========
+
+#.  Some functions return 1 and 0 instead of True and False.  How important is that?
+    I would like to change them to T/F as I believe most users will be new and backward
+    compatibility is not that important (at least in this case).
+
+#.  How important is it to maintain backward compatibility?
+
+#.  I'd like to consider changing some functions to accept dictionaries
+    Are these too complex for users of easygui (I suspect not since they are fundamental to Python) 
