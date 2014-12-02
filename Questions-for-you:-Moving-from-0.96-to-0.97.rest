@@ -7,7 +7,12 @@ Questions
     I would like to change them to T/F as I believe most users will be new and backward
     compatibility is not that important (at least in this case).
 
+
 #.  How important is it to maintain backward compatibility?
 
+
 #.  I'd like to consider changing some functions to accept dictionaries
-    Are these too complex for users of easygui (I suspect not since they are fundamental to Python) 
+    Are these too complex for users of easygui (I suspect not since they are fundamental to Python)
+
+#.  Change integerbox defaults for upperbound and lowerbound to be 'None'.  This would allow any value
+    (as long as its castable in to an integer)
