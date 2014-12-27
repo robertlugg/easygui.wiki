@@ -1,4 +1,5 @@
 I'd like to discuss the syntax of how the user would interact with easygui.  The idea is to:
+
 a) Make it a lot easier for me to add additional functionality to the widgets
 b) Provide more power to the users...coming close to what they can do natively with Tkinter
 c) Keep the interface easy
