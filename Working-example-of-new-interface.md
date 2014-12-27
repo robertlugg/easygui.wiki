@@ -1,9 +1,9 @@
 I'd like to discuss the syntax of how the user would interact with easygui.  The idea is to:
 
-1 Make it a lot easier for me to add additional functionality to the widgets
-2 Provide more power to the users...coming close to what they can do natively with Tkinter
-3 Keep the interface easy
-4 Keep away from event driven
+* Make it a lot easier for me to add additional functionality to the widgets
+* Provide more power to the users...coming close to what they can do natively with Tkinter
+* Keep the interface easy
+* Keep away from event driven
 
 There is lots to consider, but please take a look at the following code (It doesn't work yet). The idea is to show the use model that I'm proposing.
     
